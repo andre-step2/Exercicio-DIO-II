@@ -1,0 +1,22 @@
+=========================================================
+          SIMULAÇÃO EDUCACIONAL DE RANSOMWARE
+=========================================================
+
+Se esta fosse uma infecção real, seus arquivos poderiam ter
+sido bloqueados por um programa malicioso.
+
+ESTA É APENAS UMA MENSAGEM CENOGRÁFICA.
+Nenhum pagamento é solicitado. Não existe criminoso ou
+servidor de comando associado a este projeto.
+
+Neste laboratório, os arquivos de teste podem ser recuperados
+com a chave local gerada em:
+
+    keys/lab.key
+
+Execute, a partir da raiz do projeto:
+
+    python ransomware/descriptografar.py
+
+Mantenha backups offline e teste periodicamente a restauração.
+=========================================================
